@@ -8,8 +8,8 @@ logfire.configure()
 
 
 load_dotenv()
-
-client = OpenAI(api_key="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")
+API_KEY = os.getenv("OPEN_API_KEY")
+client = OpenAI(api_key=API_KEY)
 
 def get_trending_news(topic: str):
     sample_data = {
