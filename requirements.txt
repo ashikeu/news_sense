@@ -1,0 +1,6 @@
+openai
+logfire
+pydantic
+requests
+tiktoken    
+python-dotenv
